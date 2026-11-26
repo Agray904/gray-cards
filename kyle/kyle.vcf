@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Schmidt;Kyle;;;
+FN:Kyle Schmidt
+ORG:Gray Pest Control
+TITLE:Sales & Marketing
+TEL;TYPE=CELL,VOICE:+19043862379
+TEL;TYPE=WORK,VOICE:+19045007378
+EMAIL;TYPE=INTERNET,WORK:kyle@graypestcontrol.com
+URL:https://graypestcontrol.com
+ADR;TYPE=WORK:;;120 S.R. 13 N;Fruit Cove;FL;32259;USA
+END:VCARD
